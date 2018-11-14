@@ -8,6 +8,10 @@ Given a large dataset of connections as input, it provides a ranking of all node
 ### Typologies of influence
 Ranked Influence Typology algorithm is capable to detect 19 categories of influencers.
 
+Role | Description | Graph view
+--- | --- | ---
+`Amplifier` | A node that talks more than listens. It increases the flow of information. | ![Amplifier](page/img/roles_png?raw=true)
+
 ### How to use it
 ```javascript
 watchcomplexity.influence.typology(edges=Array[Object])
