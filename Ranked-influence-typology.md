@@ -1,5 +1,5 @@
 ### Description
-Detect the type of influence that each node holds within a network.
+_**Detect the type of influence that each node holds within a network.**_
 
 The algorithm detects not only the influence played by every node inside a network, but also how it contributes to the overall network (for example the word-of-mouth, content creation, and diffusion of information).
 
@@ -13,6 +13,11 @@ Role | Description | Graph view
 `Amplifier` | A node that talks more than listens. It increases the flow of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/amplifier.svg" alt="amplifier" width="80"/>
 `Blackhole` | When the node absorbs only a huge amount of information and does not emit anything. This node is totally inactive in producing information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/blackhole.svg" alt="blackhole" width="100"/>
 `Bridge` | It is a node that ties together two hubs allowing a direct passage of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/bridge.svg" alt="bridge" width="400"/>
+`Chain` | It is a link in a directed word-of-mouth chain. What it receives will be passed to the next unique connected node. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/chain.svg" alt="chain" width="350"/>
+`Channeler` | When a node directs the information channeled by a reducer or by a dam into a chain. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/channeler.svg" alt="channeler" width="350"/>
+`Connector` | A node that only connects together two common nodes. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/connector.svg" alt="connector" width="350"/>
+`Dam` | It listens too much but talks very little. It may also act as an information selector, collecting a lot of information to share what is the most relevant. It could be a big barrier to the spread of news too. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/dam.svg" alt="dam" width="100"/>
+`Emitter` | It does not listen, it is only a source of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/emitter.svg" alt="emitter" width="80"/>
 
 ### How to use it
 ```javascript
