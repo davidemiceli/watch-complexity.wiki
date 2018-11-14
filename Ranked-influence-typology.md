@@ -22,6 +22,7 @@ Role | Description | Graph view
 `Connector` | A node that only connects together two common nodes. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/connector.svg" alt="connector" width="350"/>
 `Dam` | It listens too much but talks very little. It may also act as an information selector, collecting a lot of information to share what is the most relevant. It could be a big barrier to the spread of news too. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/dam.svg" alt="dam" width="90"/>
 `Emitter` | It does not listen, it is only a source of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/emitter.svg" alt="emitter" width="70"/>
+`Emitter branch` | It is a source of information only for the single node to which it is connected. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/emitterbranch.svg" alt="emitter branch" width="100"/>
 
 ### How to use it
 ```javascript
