@@ -10,7 +10,7 @@ Ranked Influence Typology algorithm is capable to detect 19 categories of influe
 
 Role | Description | Graph view
 --- | --- | ---
-`Amplifier` | A node that talks more than listens. It increases the flow of information. | ![Amplifier](page/img/roles_png?raw=true)
+`Amplifier` | A node that talks more than listens. It increases the flow of information. | ![Amplifier](https://raw.githubusercontent.com/davidemiceli/watch-complexity/0dd6c02ff909e67ac42097adad2c5169f1766a78/page/img/roles/amplifier.svg)
 
 ### How to use it
 ```javascript
