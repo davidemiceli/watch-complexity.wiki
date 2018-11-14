@@ -16,8 +16,8 @@ Role | Description | Graph view
 `Chain` | It is a link in a directed word-of-mouth chain. What it receives will be passed to the next unique connected node. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/chain.svg" alt="chain" width="350"/>
 `Channeler` | When a node directs the information channeled by a reducer or by a dam into a chain. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/channeler.svg" alt="channeler" width="350"/>
 `Connector` | A node that only connects together two common nodes. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/connector.svg" alt="connector" width="350"/>
-`Dam` | It listens too much but talks very little. It may also act as an information selector, collecting a lot of information to share what is the most relevant. It could be a big barrier to the spread of news too. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/dam.svg" alt="dam" width="100"/>
-`Emitter` | It does not listen, it is only a source of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/emitter.svg" alt="emitter" width="80"/>
+`Dam` | It listens too much but talks very little. It may also act as an information selector, collecting a lot of information to share what is the most relevant. It could be a big barrier to the spread of news too. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/dam.svg" alt="dam" width="90"/>
+`Emitter` | It does not listen, it is only a source of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/emitter.svg" alt="emitter" width="70"/>
 
 ### How to use it
 ```javascript
