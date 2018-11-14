@@ -1,0 +1,3 @@
+# Ranked influence typology
+
+...
