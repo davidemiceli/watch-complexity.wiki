@@ -10,9 +10,9 @@ Ranked Influence Typology algorithm is capable to detect 19 categories of influe
 
 Role | Description | Graph view
 --- | --- | ---
-`Amplifier` | A node that talks more than listens. It increases the flow of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/amplifier.svg" alt="amplifier" width="80px"/>
-`Blackhole` | When the node absorbs only a huge amount of information and does not emit anything. This node is totally inactive in producing information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/blackhole.svg" alt="blackhole" width="100px"/>
-`Bridge` | It is a node that ties together two hubs allowing a direct passage of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/bridge.svg" alt="bridge" width="200"/>
+`Amplifier` | A node that talks more than listens. It increases the flow of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/amplifier.svg" alt="amplifier" width="80"/>
+`Blackhole` | When the node absorbs only a huge amount of information and does not emit anything. This node is totally inactive in producing information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/blackhole.svg" alt="blackhole" width="100"/>
+`Bridge` | It is a node that ties together two hubs allowing a direct passage of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/bridge.svg" alt="bridge" width="400"/>
 
 ### How to use it
 ```javascript
