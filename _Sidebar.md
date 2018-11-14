@@ -1,3 +1,3 @@
-- ### [Introduction](https://github.com/davidemiceli/watch-complexity/wiki)
-- ### [Algorithms](https://github.com/davidemiceli/watch-complexity/wiki/algorithms)
-  - #### [Ranked Influence Typology](https://github.com/davidemiceli/watch-complexity/wiki/Ranked-influence-typology)
+- [**Introduction**](https://github.com/davidemiceli/watch-complexity/wiki)
+- [**Algorithms**](https://github.com/davidemiceli/watch-complexity/wiki/algorithms)
+  - [**Ranked Influence Typology**](https://github.com/davidemiceli/watch-complexity/wiki/Ranked-influence-typology)
