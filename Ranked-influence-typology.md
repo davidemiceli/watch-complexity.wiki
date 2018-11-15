@@ -40,15 +40,15 @@ Role | Description | Graph view
 ```javascript
 watchcomplexity.influence.typology(edges=Array[Object])
 ```
-
-Field	| Type | Required	| Description
+#### Parameters
+Field | Type | Required	| Description
 --- | --- | --- | ---
 `edges`	| *[object]* | yes | An array of all the connections between nodes.
-`edges.from` | *string*	| yes	| The node's name or id where the edge start: the source node of the link.
-`edges.to` | *string*	| yes	| The node's name or id where the edge end: the target node of the link.
-`edges.weight` | *number*	| yes	| The weight of the connection: how strong is the bond among the linked nodes.
+`edges.from` | *string*	| yes | The node's name or id where the edge start: the source node of the link.
+`edges.to` | *string* | yes | The node's name or id where the edge end: the target node of the link.
+`edges.weight` | *number* | yes	| The weight of the connection: how strong is the bond among the linked nodes.
 
-##### Example
+##### *Example*
 ```javascript
 // The list of edges
 const edges = [
@@ -59,7 +59,18 @@ const edges = [
 // Measure the influence score and detect the influence roles
 const nodes = watchcomplexity.influence.typology(edges);
 ```
-That will return:
+#### Result
+Field | Type | Description
+| --- | --- | --- |
+`nodes` | *number* | The number of unique nodes.
+`edges` | *number* | The number of the connections between nodes.
+`distribution` | *object* | The number of nodes grouped by typology of influence.
+`ranking` | *[object]* | The list of every single node with its corresponding typology and influence score. The list is ordered by influence score (in descending order), where 100 is the maximum, 0 is the minimum.<br />E.g. `[{"node":"Sempronium","role":"Hub","score":94}, { ... }]`.
+`ranking.node` | *string* | The identifier name of the node.
+`ranking.role` | *string* | The typology of influence: the role played by that node in the network.<br />(For the list of all typologies and their characteristics see the table below).
+`ranking.score` | *float* | The influence score of the node. The score is in range 0.0-100.0.
+
+##### *Example*
 ```javascript
 {
  ranking: 
