@@ -15,14 +15,24 @@ _Ranked influence typology_ algorithm is capable to detect 19 categories of infl
 Role | Description | Graph view
 --- | --- | ---
 `Amplifier` | A node that talks more than listens. It increases the flow of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/amplifier.svg" alt="amplifier" width="80"/>
-`Blackhole` | When the node absorbs only a huge amount of information and does not emit anything. This node is totally inactive in producing information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/blackhole.svg" alt="blackhole" width="100"/>
+`Blackhole` | When the node absorbs only a huge amount of information and does not emit anything. This node is totally inactive in producing information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/blackhole.svg" alt="blackhole" width="120"/>
 `Bridge` | It is a node that ties together two hubs allowing a direct passage of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/bridge.svg" alt="bridge" width="400"/>
-`Chain` | It is a link in a directed word-of-mouth chain. What it receives will be passed to the next unique connected node. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/chain.svg" alt="chain" width="350"/>
+`Chain` | It is a link in a directed word-of-mouth chain. What it receives will be passed to the next unique connected node. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/chain.svg" alt="chain" width="300"/>
 `Channeler` | When a node directs the information channeled by a reducer or by a dam into a chain. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/channeler.svg" alt="channeler" width="350"/>
 `Connector` | A node that only connects together two common nodes. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/connector.svg" alt="connector" width="350"/>
 `Dam` | It listens too much but talks very little. It may also act as an information selector, collecting a lot of information to share what is the most relevant. It could be a big barrier to the spread of news too. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/dam.svg" alt="dam" width="90"/>
 `Emitter` | It does not listen, it is only a source of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/emitter.svg" alt="emitter" width="70"/>
 `Emitter branch` | It is a source of information only for the single node to which it is connected. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/emitterbranch.svg" alt="emitter branch" width="100"/>
+`Hub` | A key node that manages the flows and strives for the distribution of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/hub.svg" alt="Hub" width="110"/>
+`Idle` | It has a passive role, listens a bit and it is mute. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/idle.svg" alt="Idle" width="70"/>
+`Low emitter` | When a node speaks little and never listen. It is a very weak emitter. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/lowemitter.svg" alt="Low emitter" width="50"/>
+`Megamplifier` | A node that listens little but talks too much. Sometimes it could act as a megaphone to the nodes to which is connected. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/megamplifier.svg" alt="Megamplifier" width="110"/>
+`Receiver` | It holds only incoming connections. It has a pure listening role, what it receives does not return. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/receiver.svg" alt="Receiver" width="110"/>
+`Receiver branch` | It receives information only from the single node to which it is connected. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/receiverbranch.svg" alt="Receiver branch" width="110"/>
+`Reducer` | It is a negative regulator for the network reducing the flow of information. It is like a Dam but not strong enough. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/reducer.svg" alt="Reducer" width="100"/>
+`Tophub` | The most important hub of the entire network. It is often the main engine of the entire network contributing more than everyone else at the exchange of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/tophub.svg" alt="Tophub" width="120"/>
+`Transceiver` | This is usually a medium or small hub balanced between production and reception of information. It receives and emits more or less the same amount of information. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/transceiver.svg" alt="Transceiver" width="90"/>
+`Vulcano` | This node typology spreads a huge flow of information without receiving. This node is super active in producing information, but totally ignored by the incoming flow. | <img src="/davidemiceli/watch-complexity/blob/master/page/img/roles/vulcano.svg" alt="Vulcano" width="100"/>
 
 ### How to use it
 ```javascript
