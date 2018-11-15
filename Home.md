@@ -13,3 +13,4 @@ Our main goal is to do experimental research with practical applications.
 - [**Installation**](https://github.com/davidemiceli/watch-complexity/wiki/Installation)
 - [**Algorithms**](https://github.com/davidemiceli/watch-complexity/wiki/algorithms)
   - [**Ranked Influence Typology**](https://github.com/davidemiceli/watch-complexity/wiki/Ranked-influence-typology)
+- [**Testing**](https://github.com/davidemiceli/watch-complexity/wiki/testing)
