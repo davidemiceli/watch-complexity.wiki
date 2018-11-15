@@ -11,6 +11,13 @@ Given a large dataset of connections as input, it provides a ranking of all node
 
 Technically, it is a clustering algorithm useful for understanding very large and complex networks that are also impossible to visualize, grouping their components according to their internal flows.
 
+### Index of contents
+- [**Description**](https://github.com/davidemiceli/watch-complexity/wiki/Ranked-influence-typology#description)
+- [**Typologies of influence**](https://github.com/davidemiceli/watch-complexity/wiki/Ranked-influence-typology#typologies-of-influence)
+- [**How to use it**](https://github.com/davidemiceli/watch-complexity/wiki/Ranked-influence-typology#how-to-use-it)
+  - [**Parameters**](https://github.com/davidemiceli/watch-complexity/wiki/Ranked-influence-typology#parameters)
+  - [**Results**](https://github.com/davidemiceli/watch-complexity/wiki/Ranked-influence-typology#results)
+
 ### Typologies of influence
 _Ranked influence typology_ algorithm is capable to detect 19 categories of influencers.
 
@@ -59,7 +66,7 @@ const edges = [
 // Measure the influence score and detect the influence roles
 const nodes = watchcomplexity.influence.typology(edges);
 ```
-#### Result
+#### Results
 Field | Type | Description
 | --- | --- | --- |
 `nodes` | *number* | The number of unique nodes.
