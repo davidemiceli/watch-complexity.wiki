@@ -74,7 +74,7 @@ Field | Type | Description
 `distribution` | *object* | The number of nodes grouped by typology of influence.
 `ranking` | *[object]* | The list of every single node with its corresponding typology and influence score. The list is ordered by influence score (in descending order), where 100 is the maximum, 0 is the minimum.<br />E.g. `[{"node":"Sempronium","role":"Hub","score":94}, { ... }]`.
 `ranking.node` | *string* | The identifier name of the node.
-`ranking.role` | *string* | The typology of influence: the role played by that node in the network.<br />(For the list of all typologies and their characteristics see the table below).
+`ranking.role` | *string* | The typology of influence: the role played by that node in the network. (For the list of all typologies and their characteristics see the relative [table](https://github.com/davidemiceli/watch-complexity/wiki/Ranked-influence-typology#typologies-of-influence)).
 `ranking.score` | *float* | The influence score of the node. The score is in range 0.0-100.0.
 
 ##### *Example*
