@@ -9,6 +9,8 @@ The algorithm detects not only the influence played by every node inside a netwo
 
 Given a large dataset of connections as input, it provides a ranking of all nodes by influence score, reporting their typology of influence. Every node plays a certain role in the network and affects the other nodes in its own different way.
 
+Technically, it is a clustering algorithm useful for understanding very large and complex networks that are also impossible to visualize, grouping their components according to their internal flows.
+
 ### Typologies of influence
 _Ranked influence typology_ algorithm is capable to detect 19 categories of influencers.
 
