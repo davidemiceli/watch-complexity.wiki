@@ -13,4 +13,8 @@ Our main goal is to do experimental research with practical applications.
 - [**Installation**](https://github.com/davidemiceli/watch-complexity/wiki/Installation)
 - [**Algorithms**](https://github.com/davidemiceli/watch-complexity/wiki/algorithms)
   - [**Ranked Influence Typology**](https://github.com/davidemiceli/watch-complexity/wiki/Ranked-influence-typology)
+  - [**Network Similarity**](https://github.com/davidemiceli/watch-complexity/wiki/Network-similarity)
 - [**Testing**](https://github.com/davidemiceli/watch-complexity/wiki/testing)
+
+## License
+WatchComplexity is available under the [MIT license](https://opensource.org/licenses/MIT).
