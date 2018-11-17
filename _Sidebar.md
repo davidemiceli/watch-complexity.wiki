@@ -2,4 +2,5 @@
 - [**Installation**](https://github.com/davidemiceli/watch-complexity/wiki/Installation)
 - [**Algorithms**](https://github.com/davidemiceli/watch-complexity/wiki/algorithms)
   - [**Ranked Influence Typology**](https://github.com/davidemiceli/watch-complexity/wiki/Ranked-influence-typology)
+  - [**Network Similarity**](https://github.com/davidemiceli/watch-complexity/wiki/Network-similarity)
 - [**Testing**](https://github.com/davidemiceli/watch-complexity/wiki/testing)
