@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="/davidemiceli/watch-complexity/blob/master/page/img/similarity.svg"/>
+  <img src="/davidemiceli/watch-complexity/blob/master/docs/img/similarity.svg"/>
 </div>
 
 ### Description
